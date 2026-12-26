@@ -1,0 +1,1 @@
+function e(e){try{return JSON.parse(e??`null`)}catch{return null}}function t(e){return typeof e==`object`&&e?e:{}}function n(e){return Array.isArray(e)?e:[]}function r(e,t,n){return e.find(e=>e===t)??n}function i(e,t=``){return typeof e==`string`?e:t}function a(e,t){return typeof e==`boolean`?e:t}export{e as a,r as i,t as n,i as o,a as r,n as t};

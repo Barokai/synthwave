@@ -1,0 +1,23 @@
+{
+  "name": "Synthwave Background Studio",
+  "short_name": "Synthwave",
+  "description": "Animated synthwave, outrun and vaporwave backgrounds that react to music.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090312",
+  "theme_color": "#090312",
+  "categories": ["entertainment", "personalization"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Neon Sunset", "url": "./?scene=neon-sunset&ui=0", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "City Skyline Night", "url": "./?scene=city-skyline-night&ui=0", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Neon Beach", "url": "./?scene=neon-beach&ui=0", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "City Drive", "url": "./?scene=city-drive&ui=0", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
