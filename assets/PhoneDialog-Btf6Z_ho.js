@@ -1,0 +1,1 @@
+export{t as openLinkOnPhone,n as openOnPhone}from"./PhoneDialog-CGkIcotH.js";
